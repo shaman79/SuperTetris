@@ -1,0 +1,3 @@
+@echo off
+echo Starting SuperTetris...
+java -jar target/SuperTetris-1.0.0.jar %*
